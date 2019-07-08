@@ -16,3 +16,7 @@
 * Hard Drive Disk: Data remains after server restarts, but is specific to that server (not shared across servers).
 * Race Condition: When an application’s behavior is dependent on other uncontrollable events. This is an issue with storing data on disks or RAM of multiple servers.
 * Relational Database: can store at scale, improve search runtime, and maintain relationships between data fields. 
+* B-Tree: a generalization of a binary search tree, which stores sorted data, but can have more than 2 child nodes.
+* Bloom Filters: a data structure that is useful for determining if an item is probably in a data set, or definitely not in the data set. Bloom filters don’t actually store the data themselves.
+* Primary key: consists of one or more column in a table that are unique to each record (each row)
+* Foreign key: a key in a table that contains the primary key of another table.
