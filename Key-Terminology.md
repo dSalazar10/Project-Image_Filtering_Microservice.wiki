@@ -23,3 +23,6 @@
 * Content Delivery Network (CDN): are a network of proxy servers that are placed closer to end users to deliver data and compute. CDNs reduce latency for end users.
 * AES 256: Advanced Encryption Standard with a 256-bit key. This is a popular encryption standard.
 * CORS: Cross Origin Resource Sharing. This defines how a client can interact with a resource, and what the client can and cannot do with that resource. Setting the CORS policy of our S3 bucket allows our client to communicate with the S3 bucket using the SignedURL pattern.
+* HIPPA: HIPAA (Health Insurance Portability and Accountability Act) is a law in the U.S that requires data privacy and security for medical information.
+* IAM user role: an IAM role can give a user a set of permissions to access one or more services.
+* IAM service role: an IAM role gives a service a set of permissions to access one or more services.
