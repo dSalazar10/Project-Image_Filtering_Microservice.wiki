@@ -20,3 +20,4 @@
 * Bloom Filters: a data structure that is useful for determining if an item is probably in a data set, or definitely not in the data set. Bloom filters don’t actually store the data themselves.
 * Primary key: consists of one or more column in a table that are unique to each record (each row)
 * Foreign key: a key in a table that contains the primary key of another table.
+* Content Delivery Network (CDN): are a network of proxy servers that are placed closer to end users to deliver data and compute. CDNs reduce latency for end users.
