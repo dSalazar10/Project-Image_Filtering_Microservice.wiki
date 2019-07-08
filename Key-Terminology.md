@@ -10,6 +10,9 @@
 * Technical Debt: The cost (in time and resources) of additional code rework caused by choosing an easy solution now instead of using a better approach that would take longer to implement.
 * Microservices: individual specialized hardware designed to accomplish a specific task. Specific tasks may include things like authentication, image processing, or data management.
 * Consumable APIs: APIs that are accessible to those outside of the organization, for example, a consumable API allows programmers to search Tweets or Yelp reviews.
-*Unit Tests: Ensure atomic functions and methods perform their tasks correctly or fail appropriately.
-
-Integration Tests: these ensure our entire perform their tasks correctly, fails appropriately, and communicates with other systems in a predictable manner (so they integrate properly). We'll be playing with Postman as our unit testing framework. We'll be covering the basics so checkout the docs!
+* Unit Tests: Ensure atomic functions and methods perform their tasks correctly or fail appropriately.
+* Integration Tests: these ensure our entire endpoint perform their tasks correctly, fails appropriately, and communicates with other systems in a predictable manner (so they integrate properly).
+* RAM (Random Access Memory): Data can be accessed quickly, but is erased once the server restarts. It may be okay to use RAM when prototyping, and later replace it with a database.
+* Hard Drive Disk: Data remains after server restarts, but is specific to that server (not shared across servers).
+* Race Condition: When an application’s behavior is dependent on other uncontrollable events. This is an issue with storing data on disks or RAM of multiple servers.
+* Relational Database: can store at scale, improve search runtime, and maintain relationships between data fields. 
