@@ -1,1 +1,1 @@
-![HTTP Status Codes](https://www.restapitutorial.com/httpstatuscodes.html)
+[HTTP Status Codes](https://www.restapitutorial.com/httpstatuscodes.html)
